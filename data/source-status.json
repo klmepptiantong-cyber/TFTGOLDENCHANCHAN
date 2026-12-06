@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T01:32:17.540Z",
+  "fetchedAt": "2026-12-06T13:00:10.869Z",
   "authoritativePatch": "18.1b",
   "patchAuthority": {
     "id": "official-taptap",
@@ -14,7 +14,7 @@
       "ok": true,
       "patch": "18.1b",
       "url": "https://www.taptap.cn/moment/841982769956390376",
-      "fetchedAt": "2026-12-06T01:32:17.540Z",
+      "fetchedAt": "2026-12-06T13:00:02.098Z",
       "mode": "patch-authority"
     },
     "datatft": {
@@ -22,7 +22,7 @@
       "ok": false,
       "patch": null,
       "url": "https://jcc.datatft.com/explorer",
-      "fetchedAt": "2026-12-06T01:32:16.401Z",
+      "fetchedAt": "2026-12-06T13:00:01.961Z",
       "mode": "metadata-only",
       "rankLabel": null,
       "supportsRankFilter": false,
@@ -39,7 +39,7 @@
       "heroPictureCount": 65,
       "compsWithHeroPictures": 27,
       "structuredCompsWithEquipment": 27,
-      "fetchedAt": "2026-12-06T01:32:16.919Z",
+      "fetchedAt": "2026-12-06T13:00:10.869Z",
       "mode": "comp-stats-lineups-equipment-and-pictures",
       "rankBand": "all",
       "patch": "19.1",
