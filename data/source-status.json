@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T14:10:07.130Z",
+  "fetchedAt": "2026-12-20T19:51:25.434Z",
   "authoritativePatch": "18.1b",
   "patchAuthority": {
     "id": "official-taptap",
@@ -14,7 +14,7 @@
       "ok": true,
       "patch": "18.1b",
       "url": "https://www.taptap.cn/moment/841982769956390376",
-      "fetchedAt": "2026-12-20T14:10:01.704Z",
+      "fetchedAt": "2026-12-20T19:51:25.434Z",
       "mode": "patch-authority"
     },
     "datatft": {
@@ -22,7 +22,7 @@
       "ok": false,
       "patch": null,
       "url": "https://jcc.datatft.com/explorer",
-      "fetchedAt": "2026-12-20T14:10:01.478Z",
+      "fetchedAt": "2026-12-20T19:51:24.567Z",
       "mode": "metadata-only",
       "rankLabel": null,
       "supportsRankFilter": false,
@@ -34,27 +34,27 @@
       "url": "https://www.dataj.cc/comp",
       "equipmentUrl": "https://www.dataj.cc/equip",
       "equipmentDictionaryOk": true,
-      "equipmentDictionarySize": 143,
-      "equipmentPictureCount": 143,
-      "heroPictureCount": 58,
+      "equipmentDictionarySize": 144,
+      "equipmentPictureCount": 144,
+      "heroPictureCount": 59,
       "compsWithHeroPictures": 33,
       "structuredCompsWithEquipment": 33,
-      "fetchedAt": "2026-12-20T14:10:07.130Z",
+      "fetchedAt": "2026-12-20T19:51:25.273Z",
       "mode": "comp-stats-lineups-equipment-and-pictures",
       "rankBand": "all",
       "patch": "19.2",
-      "totalGames": 68799,
+      "totalGames": 92260,
       "comps": [
         {
           "id": "dataj-月男璐璐",
           "datajCompId": "154",
           "name": "月男璐璐",
           "tier": "C",
-          "avgPlace": 3.8,
+          "avgPlace": 4.18,
           "playRate": 0,
-          "winRate": 26.67,
-          "top4Rate": 66.67,
-          "sampleSize": 15,
+          "winRate": 23.53,
+          "top4Rate": 58.82,
+          "sampleSize": 17,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "厄斐琉斯",
@@ -261,11 +261,11 @@
           "datajCompId": "150",
           "name": "琴女17",
           "tier": "S",
-          "avgPlace": 3.82,
+          "avgPlace": 3.84,
           "playRate": 0.16,
-          "winRate": 41.32,
-          "top4Rate": 58.24,
-          "sampleSize": 1365,
+          "winRate": 40.89,
+          "top4Rate": 57.96,
+          "sampleSize": 1898,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "娑娜"
@@ -473,8 +473,8 @@
           "avgPlace": 4.2,
           "playRate": 1.14,
           "winRate": 13.85,
-          "top4Rate": 55.91,
-          "sampleSize": 9772,
+          "top4Rate": 56.1,
+          "sampleSize": 13115,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "艾希",
@@ -669,15 +669,212 @@
           ]
         },
         {
+          "id": "dataj-6护卫",
+          "datajCompId": "126",
+          "name": "6护卫",
+          "tier": "A",
+          "avgPlace": 4.32,
+          "playRate": 1.08,
+          "winRate": 13.42,
+          "top4Rate": 54.25,
+          "sampleSize": 12518,
+          "sampleSizeSource": "dataj-sampleCount",
+          "sourceCoreUnits": [
+            "烈娜塔戈拉斯克",
+            "萨勒芬妮",
+            "内瑟斯"
+          ],
+          "sourceFlexUnits": [
+            "蕾欧娜",
+            "奎桑提",
+            "贾克斯",
+            "莉莉娅",
+            "凯南"
+          ],
+          "sourceCarries": [
+            {
+              "name": "烈娜塔戈拉斯克",
+              "role": "carry",
+              "targetStars": 3,
+              "price": 2
+            },
+            {
+              "name": "萨勒芬妮",
+              "role": "subcarry",
+              "targetStars": 3,
+              "price": 2
+            }
+          ],
+          "sourceTraits": [
+            "护卫",
+            "古典乐",
+            "独立音乐人",
+            "心之钢"
+          ],
+          "sourceEquipmentIdsByHero": {
+            "烈娜塔戈拉斯克": [
+              "2017",
+              "2003"
+            ],
+            "内瑟斯": [
+              "2006",
+              "2012",
+              "2017"
+            ],
+            "蕾欧娜": [
+              "2034",
+              "2025",
+              "2018"
+            ],
+            "萨勒芬妮": [
+              "2011",
+              "2020",
+              "2004"
+            ]
+          },
+          "sourceEquipmentNamesByHero": {
+            "烈娜塔戈拉斯克": [
+              "大天使之杖",
+              "海克斯科技枪刃"
+            ],
+            "内瑟斯": [
+              "汲取剑",
+              "泰坦的坚决",
+              "大天使之杖"
+            ],
+            "蕾欧娜": [
+              "狂徒铠甲",
+              "振奋盔甲",
+              "冕卫"
+            ],
+            "萨勒芬妮": [
+              "虚空之杖",
+              "莫雷洛秘典",
+              "朔极之矛"
+            ]
+          },
+          "sourceEquipmentPicturesById": {
+            "2003": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2003.png",
+            "2004": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png",
+            "2006": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2006.png",
+            "2011": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
+            "2012": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2052.png",
+            "2017": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2017.png",
+            "2018": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/crownguard.png",
+            "2020": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
+            "2025": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
+            "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png"
+          },
+          "sourceEquipmentPicturesByName": {
+            "大天使之杖": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2017.png",
+            "海克斯科技枪刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2003.png",
+            "汲取剑": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2006.png",
+            "泰坦的坚决": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2052.png",
+            "狂徒铠甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
+            "振奋盔甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
+            "冕卫": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/crownguard.png",
+            "虚空之杖": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
+            "莫雷洛秘典": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
+            "朔极之矛": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png"
+          },
+          "sourceEquipmentNamesComplete": true,
+          "sourceEquipmentNameCoverage": {
+            "mapped": 11,
+            "total": 11
+          },
+          "sourceLineup": [
+            {
+              "name": "烈娜塔戈拉斯克",
+              "heroId": "2563",
+              "isCore": true,
+              "isCarry": true,
+              "isSubCarry": false,
+              "price": 2,
+              "targetStars": 3,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png"
+            },
+            {
+              "name": "萨勒芬妮",
+              "heroId": "2567",
+              "isCore": true,
+              "isCarry": false,
+              "isSubCarry": true,
+              "price": 2,
+              "targetStars": 3,
+              "picture": null
+            },
+            {
+              "name": "内瑟斯",
+              "heroId": "2561",
+              "isCore": true,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 2,
+              "targetStars": 3,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png"
+            },
+            {
+              "name": "蕾欧娜",
+              "heroId": "4559",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png"
+            },
+            {
+              "name": "奎桑提",
+              "heroId": "3558",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 3,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png"
+            },
+            {
+              "name": "贾克斯",
+              "heroId": "2556",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 2,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jax.png"
+            },
+            {
+              "name": "莉莉娅",
+              "heroId": "1556",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 1,
+              "targetStars": 3,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lillia.png"
+            },
+            {
+              "name": "凯南",
+              "heroId": "1554",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 1,
+              "targetStars": 3,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kennen.png"
+            }
+          ]
+        },
+        {
           "id": "dataj-五杀摇滚",
           "datajCompId": "138",
           "name": "五杀摇滚",
           "tier": "S",
-          "avgPlace": 4.25,
-          "playRate": 0.77,
-          "winRate": 16.41,
-          "top4Rate": 54.54,
-          "sampleSize": 6635,
+          "avgPlace": 4.27,
+          "playRate": 0.75,
+          "winRate": 16.44,
+          "top4Rate": 53.74,
+          "sampleSize": 8640,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "凯尔",
@@ -877,212 +1074,15 @@
           ]
         },
         {
-          "id": "dataj-6护卫",
-          "datajCompId": "126",
-          "name": "6护卫",
-          "tier": "A",
-          "avgPlace": 4.36,
-          "playRate": 1.08,
-          "winRate": 13.03,
-          "top4Rate": 53.83,
-          "sampleSize": 9329,
-          "sampleSizeSource": "dataj-sampleCount",
-          "sourceCoreUnits": [
-            "烈娜塔戈拉斯克",
-            "萨勒芬妮",
-            "内瑟斯"
-          ],
-          "sourceFlexUnits": [
-            "蕾欧娜",
-            "奎桑提",
-            "贾克斯",
-            "莉莉娅",
-            "凯南"
-          ],
-          "sourceCarries": [
-            {
-              "name": "烈娜塔戈拉斯克",
-              "role": "carry",
-              "targetStars": 3,
-              "price": 2
-            },
-            {
-              "name": "萨勒芬妮",
-              "role": "subcarry",
-              "targetStars": 3,
-              "price": 2
-            }
-          ],
-          "sourceTraits": [
-            "护卫",
-            "古典乐",
-            "独立音乐人",
-            "心之钢"
-          ],
-          "sourceEquipmentIdsByHero": {
-            "烈娜塔戈拉斯克": [
-              "2017",
-              "2003"
-            ],
-            "内瑟斯": [
-              "2006",
-              "2012",
-              "2017"
-            ],
-            "蕾欧娜": [
-              "2034",
-              "2025",
-              "2018"
-            ],
-            "萨勒芬妮": [
-              "2011",
-              "2020",
-              "2004"
-            ]
-          },
-          "sourceEquipmentNamesByHero": {
-            "烈娜塔戈拉斯克": [
-              "大天使之杖",
-              "海克斯科技枪刃"
-            ],
-            "内瑟斯": [
-              "汲取剑",
-              "泰坦的坚决",
-              "大天使之杖"
-            ],
-            "蕾欧娜": [
-              "狂徒铠甲",
-              "振奋盔甲",
-              "冕卫"
-            ],
-            "萨勒芬妮": [
-              "虚空之杖",
-              "莫雷洛秘典",
-              "朔极之矛"
-            ]
-          },
-          "sourceEquipmentPicturesById": {
-            "2003": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2003.png",
-            "2004": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png",
-            "2006": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2006.png",
-            "2011": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
-            "2012": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2052.png",
-            "2017": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2017.png",
-            "2018": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/crownguard.png",
-            "2020": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
-            "2025": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
-            "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png"
-          },
-          "sourceEquipmentPicturesByName": {
-            "大天使之杖": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2017.png",
-            "海克斯科技枪刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2003.png",
-            "汲取剑": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2006.png",
-            "泰坦的坚决": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2052.png",
-            "狂徒铠甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
-            "振奋盔甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
-            "冕卫": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/crownguard.png",
-            "虚空之杖": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
-            "莫雷洛秘典": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
-            "朔极之矛": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png"
-          },
-          "sourceEquipmentNamesComplete": true,
-          "sourceEquipmentNameCoverage": {
-            "mapped": 11,
-            "total": 11
-          },
-          "sourceLineup": [
-            {
-              "name": "烈娜塔戈拉斯克",
-              "heroId": "2563",
-              "isCore": true,
-              "isCarry": true,
-              "isSubCarry": false,
-              "price": 2,
-              "targetStars": 3,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png"
-            },
-            {
-              "name": "萨勒芬妮",
-              "heroId": "2567",
-              "isCore": true,
-              "isCarry": false,
-              "isSubCarry": true,
-              "price": 2,
-              "targetStars": 3,
-              "picture": null
-            },
-            {
-              "name": "内瑟斯",
-              "heroId": "2561",
-              "isCore": true,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 2,
-              "targetStars": 3,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png"
-            },
-            {
-              "name": "蕾欧娜",
-              "heroId": "4559",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png"
-            },
-            {
-              "name": "奎桑提",
-              "heroId": "3558",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 3,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png"
-            },
-            {
-              "name": "贾克斯",
-              "heroId": "2556",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 2,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jax.png"
-            },
-            {
-              "name": "莉莉娅",
-              "heroId": "1556",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 1,
-              "targetStars": 3,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lillia.png"
-            },
-            {
-              "name": "凯南",
-              "heroId": "1554",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 1,
-              "targetStars": 3,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kennen.png"
-            }
-          ]
-        },
-        {
           "id": "dataj-离子火花",
           "datajCompId": "139",
           "name": "离子火花",
           "tier": "B",
-          "avgPlace": 4.42,
-          "playRate": 0.55,
-          "winRate": 10.29,
-          "top4Rate": 51.72,
-          "sampleSize": 4696,
+          "avgPlace": 4.41,
+          "playRate": 0.53,
+          "winRate": 10.45,
+          "top4Rate": 51.75,
+          "sampleSize": 6114,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "金克丝",
@@ -1282,11 +1282,11 @@
           "datajCompId": "159",
           "name": "永恩亚索",
           "tier": "B",
-          "avgPlace": 4.46,
-          "playRate": 0.64,
-          "winRate": 9.24,
-          "top4Rate": 51.62,
-          "sampleSize": 5517,
+          "avgPlace": 4.5,
+          "playRate": 0.74,
+          "winRate": 8.79,
+          "top4Rate": 50.99,
+          "sampleSize": 8497,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [],
           "sourceFlexUnits": [
@@ -1458,217 +1458,15 @@
           ]
         },
         {
-          "id": "dataj-爵士天使",
-          "datajCompId": "153",
-          "name": "爵士天使",
-          "tier": "B",
-          "avgPlace": 4.49,
-          "playRate": 1.31,
-          "winRate": 11.88,
-          "top4Rate": 49.64,
-          "sampleSize": 11272,
-          "sampleSizeSource": "dataj-sampleCount",
-          "sourceCoreUnits": [
-            "凯尔",
-            "梅尔",
-            "约里克"
-          ],
-          "sourceFlexUnits": [
-            "洛克",
-            "巴德",
-            "斯维因",
-            "加里奥",
-            "奥拉夫",
-            "地狱偶像"
-          ],
-          "sourceCarries": [
-            {
-              "name": "凯尔",
-              "role": "carry",
-              "targetStars": null,
-              "price": 4
-            },
-            {
-              "name": "梅尔",
-              "role": "subcarry",
-              "targetStars": null,
-              "price": 4
-            }
-          ],
-          "sourceTraits": [
-            "五杀乐队",
-            "迅击鼓手",
-            "摇滚恶魔",
-            "法师",
-            "爵士乐",
-            "主唱",
-            "主宰",
-            "R&B"
-          ],
-          "sourceEquipmentIdsByHero": {
-            "约里克": [
-              "2034",
-              "2025",
-              "2028"
-            ],
-            "凯尔": [
-              "2016",
-              "2038",
-              "2010"
-            ],
-            "梅尔": [
-              "2020",
-              "2011",
-              "2004"
-            ]
-          },
-          "sourceEquipmentNamesByHero": {
-            "约里克": [
-              "狂徒铠甲",
-              "振奋盔甲",
-              "石像鬼石板甲"
-            ],
-            "凯尔": [
-              "班克斯的魔法帽",
-              "珠光护手",
-              "鬼索的狂暴之刃"
-            ],
-            "梅尔": [
-              "莫雷洛秘典",
-              "虚空之杖",
-              "朔极之矛"
-            ]
-          },
-          "sourceEquipmentPicturesById": {
-            "2004": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png",
-            "2010": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png",
-            "2011": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
-            "2016": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2016.png",
-            "2020": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
-            "2025": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
-            "2028": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
-            "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
-            "2038": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png"
-          },
-          "sourceEquipmentPicturesByName": {
-            "狂徒铠甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
-            "振奋盔甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
-            "石像鬼石板甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
-            "班克斯的魔法帽": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2016.png",
-            "珠光护手": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png",
-            "鬼索的狂暴之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png",
-            "莫雷洛秘典": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
-            "虚空之杖": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
-            "朔极之矛": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png"
-          },
-          "sourceEquipmentNamesComplete": true,
-          "sourceEquipmentNameCoverage": {
-            "mapped": 9,
-            "total": 9
-          },
-          "sourceLineup": [
-            {
-              "name": "凯尔",
-              "heroId": "4558",
-              "isCore": true,
-              "isCarry": true,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png"
-            },
-            {
-              "name": "梅尔",
-              "heroId": "4561",
-              "isCore": true,
-              "isCarry": false,
-              "isSubCarry": true,
-              "price": 4,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png"
-            },
-            {
-              "name": "约里克",
-              "heroId": "4569",
-              "isCore": true,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png"
-            },
-            {
-              "name": "洛克",
-              "heroId": "4560",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_locke.png"
-            },
-            {
-              "name": "巴德",
-              "heroId": "3554",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 3,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_bard.png"
-            },
-            {
-              "name": "斯维因",
-              "heroId": "3563",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 3,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_swain.png"
-            },
-            {
-              "name": "加里奥",
-              "heroId": "3557",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 3,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png"
-            },
-            {
-              "name": "奥拉夫",
-              "heroId": "1558",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 1,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_olaf.png"
-            },
-            {
-              "name": "地狱偶像",
-              "heroId": "8575",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 0,
-              "targetStars": null,
-              "picture": null
-            }
-          ]
-        },
-        {
           "id": "dataj-国风95",
           "datajCompId": "149",
           "name": "国风95",
           "tier": "B",
           "avgPlace": 4.41,
           "playRate": 0.06,
-          "winRate": 13.2,
-          "top4Rate": 49.4,
-          "sampleSize": 500,
+          "winRate": 13.19,
+          "top4Rate": 50.07,
+          "sampleSize": 667,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "霞",
@@ -1890,15 +1688,217 @@
           ]
         },
         {
+          "id": "dataj-爵士天使",
+          "datajCompId": "153",
+          "name": "爵士天使",
+          "tier": "B",
+          "avgPlace": 4.49,
+          "playRate": 1.3,
+          "winRate": 11.73,
+          "top4Rate": 49.9,
+          "sampleSize": 15006,
+          "sampleSizeSource": "dataj-sampleCount",
+          "sourceCoreUnits": [
+            "凯尔",
+            "梅尔",
+            "约里克"
+          ],
+          "sourceFlexUnits": [
+            "洛克",
+            "巴德",
+            "斯维因",
+            "加里奥",
+            "奥拉夫",
+            "地狱偶像"
+          ],
+          "sourceCarries": [
+            {
+              "name": "凯尔",
+              "role": "carry",
+              "targetStars": null,
+              "price": 4
+            },
+            {
+              "name": "梅尔",
+              "role": "subcarry",
+              "targetStars": null,
+              "price": 4
+            }
+          ],
+          "sourceTraits": [
+            "五杀乐队",
+            "迅击鼓手",
+            "摇滚恶魔",
+            "法师",
+            "爵士乐",
+            "主唱",
+            "主宰",
+            "R&B"
+          ],
+          "sourceEquipmentIdsByHero": {
+            "约里克": [
+              "2034",
+              "2025",
+              "2028"
+            ],
+            "凯尔": [
+              "2016",
+              "2038",
+              "2010"
+            ],
+            "梅尔": [
+              "2020",
+              "2011",
+              "2004"
+            ]
+          },
+          "sourceEquipmentNamesByHero": {
+            "约里克": [
+              "狂徒铠甲",
+              "振奋盔甲",
+              "石像鬼石板甲"
+            ],
+            "凯尔": [
+              "班克斯的魔法帽",
+              "珠光护手",
+              "鬼索的狂暴之刃"
+            ],
+            "梅尔": [
+              "莫雷洛秘典",
+              "虚空之杖",
+              "朔极之矛"
+            ]
+          },
+          "sourceEquipmentPicturesById": {
+            "2004": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png",
+            "2010": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png",
+            "2011": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
+            "2016": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2016.png",
+            "2020": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
+            "2025": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
+            "2028": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
+            "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
+            "2038": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png"
+          },
+          "sourceEquipmentPicturesByName": {
+            "狂徒铠甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
+            "振奋盔甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
+            "石像鬼石板甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
+            "班克斯的魔法帽": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2016.png",
+            "珠光护手": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png",
+            "鬼索的狂暴之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png",
+            "莫雷洛秘典": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
+            "虚空之杖": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
+            "朔极之矛": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png"
+          },
+          "sourceEquipmentNamesComplete": true,
+          "sourceEquipmentNameCoverage": {
+            "mapped": 9,
+            "total": 9
+          },
+          "sourceLineup": [
+            {
+              "name": "凯尔",
+              "heroId": "4558",
+              "isCore": true,
+              "isCarry": true,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png"
+            },
+            {
+              "name": "梅尔",
+              "heroId": "4561",
+              "isCore": true,
+              "isCarry": false,
+              "isSubCarry": true,
+              "price": 4,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png"
+            },
+            {
+              "name": "约里克",
+              "heroId": "4569",
+              "isCore": true,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png"
+            },
+            {
+              "name": "洛克",
+              "heroId": "4560",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_locke.png"
+            },
+            {
+              "name": "巴德",
+              "heroId": "3554",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 3,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_bard.png"
+            },
+            {
+              "name": "斯维因",
+              "heroId": "3563",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 3,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_swain.png"
+            },
+            {
+              "name": "加里奥",
+              "heroId": "3557",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 3,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png"
+            },
+            {
+              "name": "奥拉夫",
+              "heroId": "1558",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 1,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_olaf.png"
+            },
+            {
+              "name": "地狱偶像",
+              "heroId": "8575",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 0,
+              "targetStars": null,
+              "picture": null
+            }
+          ]
+        },
+        {
           "id": "dataj-赌死歌",
           "datajCompId": "157",
           "name": "赌死歌",
           "tier": "D",
-          "avgPlace": 4.85,
+          "avgPlace": 4.93,
           "playRate": 0.04,
-          "winRate": 5.01,
-          "top4Rate": 46.44,
-          "sampleSize": 379,
+          "winRate": 4.44,
+          "top4Rate": 45.16,
+          "sampleSize": 496,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "卡尔萨斯",
@@ -2060,7 +2060,7 @@
               "isSubCarry": false,
               "price": 4,
               "targetStars": null,
-              "picture": null
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_zac.png"
             },
             {
               "name": "约里克",
@@ -2089,11 +2089,11 @@
           "datajCompId": "132",
           "name": "爵士金克丝",
           "tier": "C",
-          "avgPlace": 4.77,
-          "playRate": 0.37,
-          "winRate": 7.85,
-          "top4Rate": 44.36,
-          "sampleSize": 3172,
+          "avgPlace": 4.76,
+          "playRate": 0.36,
+          "winRate": 7.82,
+          "top4Rate": 44.48,
+          "sampleSize": 4168,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "金克丝",
@@ -2259,7 +2259,7 @@
               "isSubCarry": false,
               "price": 4,
               "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yuumi.png"
+              "picture": null
             },
             {
               "name": "布隆",
@@ -2308,11 +2308,11 @@
           "datajCompId": "155",
           "name": "心之钢",
           "tier": "D",
-          "avgPlace": 4.86,
+          "avgPlace": 4.88,
           "playRate": 0.17,
-          "winRate": 11.04,
-          "top4Rate": 43.75,
-          "sampleSize": 1495,
+          "winRate": 11.02,
+          "top4Rate": 43.26,
+          "sampleSize": 1951,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "厄斐琉斯",
@@ -2515,11 +2515,11 @@
           "datajCompId": "124",
           "name": "高能流行",
           "tier": "C",
-          "avgPlace": 4.76,
-          "playRate": 0.31,
-          "winRate": 13.22,
-          "top4Rate": 43.48,
-          "sampleSize": 2647,
+          "avgPlace": 4.78,
+          "playRate": 0.29,
+          "winRate": 13.24,
+          "top4Rate": 42.87,
+          "sampleSize": 3406,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "吉格斯",
@@ -2725,123 +2725,96 @@
           ]
         },
         {
-          "id": "dataj-爆梗重拳",
-          "datajCompId": "142",
-          "name": "爆梗重拳",
+          "id": "dataj-他是电-他是光",
+          "datajCompId": "145",
+          "name": "他是电 他是光",
           "tier": "D",
-          "avgPlace": 4.43,
-          "playRate": 0,
-          "winRate": 14.29,
-          "top4Rate": 42.86,
-          "sampleSize": 7,
+          "avgPlace": 4.94,
+          "playRate": 0.05,
+          "winRate": 9.48,
+          "top4Rate": 42.16,
+          "sampleSize": 612,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
-            "瑟提"
+            "凯南"
           ],
           "sourceFlexUnits": [
-            "厄斐琉斯",
             "蕾欧娜",
-            "拉露恩",
-            "永恩",
+            "赛娜",
+            "艾克",
             "奎桑提",
-            "伊泽瑞尔",
-            "凯隐"
+            "贾克斯",
+            "内瑟斯",
+            "莉莉娅"
           ],
           "sourceCarries": [
             {
-              "name": "瑟提",
+              "name": "凯南",
               "role": "carry",
               "targetStars": 3,
               "price": 1
             }
           ],
           "sourceTraits": [
-            "心之钢",
             "护卫",
-            "经纪人",
-            "舞者"
+            "真实伤害",
+            "心之钢"
           ],
           "sourceEquipmentIdsByHero": {
-            "瑟提": [
-              "2001",
-              "2039",
-              "2042"
+            "凯南": [
+              "2042",
+              "2038",
+              "2039"
             ],
             "蕾欧娜": [
+              "2025",
               "2028",
-              "2034",
-              "2025"
-            ],
-            "厄斐琉斯": [
-              "2010",
-              "2037",
-              "2009"
+              "2034"
             ]
           },
           "sourceEquipmentNamesByHero": {
-            "瑟提": [
-              "无尽之刃",
-              "正义之手",
-              "强袭者的链枷"
+            "凯南": [
+              "强袭者的链枷",
+              "珠光护手",
+              "正义之手"
             ],
             "蕾欧娜": [
+              "振奋盔甲",
               "石像鬼石板甲",
-              "狂徒铠甲",
-              "振奋盔甲"
-            ],
-            "厄斐琉斯": [
-              "鬼索的狂暴之刃",
-              "最后的轻语",
-              "红霸符"
+              "狂徒铠甲"
             ]
           },
           "sourceEquipmentPicturesById": {
-            "2001": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
-            "2009": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2009.png",
-            "2010": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png",
             "2025": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
             "2028": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
             "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
-            "2037": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png",
+            "2038": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png",
             "2039": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2039.png",
             "2042": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/strikersflail.png"
           },
           "sourceEquipmentPicturesByName": {
-            "无尽之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
-            "正义之手": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2039.png",
             "强袭者的链枷": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/strikersflail.png",
-            "石像鬼石板甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
-            "狂徒铠甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
+            "珠光护手": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png",
+            "正义之手": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2039.png",
             "振奋盔甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
-            "鬼索的狂暴之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png",
-            "最后的轻语": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png",
-            "红霸符": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2009.png"
+            "石像鬼石板甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
+            "狂徒铠甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png"
           },
           "sourceEquipmentNamesComplete": true,
           "sourceEquipmentNameCoverage": {
-            "mapped": 9,
-            "total": 9
+            "mapped": 6,
+            "total": 6
           },
           "sourceLineup": [
             {
-              "name": "瑟提",
-              "heroId": "1566",
+              "name": "凯南",
+              "heroId": "1554",
               "isCore": true,
               "isCarry": true,
               "isSubCarry": false,
               "price": 1,
               "targetStars": 3,
-              "picture": null
-            },
-            {
-              "name": "厄斐琉斯",
-              "heroId": "5552",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 5,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aphelios.png"
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kennen.png"
             },
             {
               "name": "蕾欧娜",
@@ -2854,24 +2827,24 @@
               "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png"
             },
             {
-              "name": "拉露恩",
-              "heroId": "3550",
+              "name": "赛娜",
+              "heroId": "3561",
               "isCore": false,
               "isCarry": false,
               "isSubCarry": false,
-              "price": 4,
+              "price": 3,
               "targetStars": null,
               "picture": null
             },
             {
-              "name": "永恩",
-              "heroId": "4568",
+              "name": "艾克",
+              "heroId": "3555",
               "isCore": false,
               "isCarry": false,
               "isSubCarry": false,
-              "price": 4,
+              "price": 3,
               "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png"
+              "picture": null
             },
             {
               "name": "奎桑提",
@@ -2884,24 +2857,34 @@
               "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png"
             },
             {
-              "name": "伊泽瑞尔",
-              "heroId": "2553",
+              "name": "贾克斯",
+              "heroId": "2556",
               "isCore": false,
               "isCarry": false,
               "isSubCarry": false,
               "price": 2,
               "targetStars": null,
-              "picture": null
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jax.png"
             },
             {
-              "name": "凯隐",
-              "heroId": "1553",
+              "name": "内瑟斯",
+              "heroId": "2561",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 2,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png"
+            },
+            {
+              "name": "莉莉娅",
+              "heroId": "1556",
               "isCore": false,
               "isCarry": false,
               "isSubCarry": false,
               "price": 1,
               "targetStars": null,
-              "picture": null
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lillia.png"
             }
           ]
         },
@@ -2911,10 +2894,10 @@
           "name": "编舞永恩",
           "tier": "D",
           "avgPlace": 4.92,
-          "playRate": 0.17,
-          "winRate": 11.24,
-          "top4Rate": 42.49,
-          "sampleSize": 1424,
+          "playRate": 0.16,
+          "winRate": 12.19,
+          "top4Rate": 42.08,
+          "sampleSize": 1830,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "阿狸",
@@ -3109,15 +3092,191 @@
           ]
         },
         {
+          "id": "dataj-主宰花射",
+          "datajCompId": "152",
+          "name": "主宰花射",
+          "tier": "D",
+          "avgPlace": 4.9,
+          "playRate": 0.32,
+          "winRate": 7.51,
+          "top4Rate": 41.89,
+          "sampleSize": 3650,
+          "sampleSizeSource": "dataj-sampleCount",
+          "sourceCoreUnits": [
+            "薇恩",
+            "扎克",
+            "约里克"
+          ],
+          "sourceFlexUnits": [
+            "崔斯特",
+            "布隆",
+            "德莱文",
+            "奥拉夫",
+            "纳尔"
+          ],
+          "sourceCarries": [
+            {
+              "name": "薇恩",
+              "role": "carry",
+              "targetStars": null,
+              "price": 4
+            }
+          ],
+          "sourceTraits": [
+            "花式射手",
+            "主宰",
+            "五杀乐队",
+            "大触打击乐",
+            "探戈"
+          ],
+          "sourceEquipmentIdsByHero": {
+            "扎克": [
+              "2028",
+              "2025",
+              "2034"
+            ],
+            "约里克": [
+              "2028",
+              "2034",
+              "2025"
+            ],
+            "薇恩": [
+              "2010",
+              "2001",
+              "2037"
+            ]
+          },
+          "sourceEquipmentNamesByHero": {
+            "扎克": [
+              "石像鬼石板甲",
+              "振奋盔甲",
+              "狂徒铠甲"
+            ],
+            "约里克": [
+              "石像鬼石板甲",
+              "狂徒铠甲",
+              "振奋盔甲"
+            ],
+            "薇恩": [
+              "鬼索的狂暴之刃",
+              "无尽之刃",
+              "最后的轻语"
+            ]
+          },
+          "sourceEquipmentPicturesById": {
+            "2001": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
+            "2010": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png",
+            "2025": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
+            "2028": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
+            "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
+            "2037": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png"
+          },
+          "sourceEquipmentPicturesByName": {
+            "石像鬼石板甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
+            "振奋盔甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
+            "狂徒铠甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
+            "鬼索的狂暴之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png",
+            "无尽之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
+            "最后的轻语": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png"
+          },
+          "sourceEquipmentNamesComplete": true,
+          "sourceEquipmentNameCoverage": {
+            "mapped": 9,
+            "total": 9
+          },
+          "sourceLineup": [
+            {
+              "name": "薇恩",
+              "heroId": "4564",
+              "isCore": true,
+              "isCarry": true,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_vayne.png"
+            },
+            {
+              "name": "扎克",
+              "heroId": "4570",
+              "isCore": true,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_zac.png"
+            },
+            {
+              "name": "约里克",
+              "heroId": "4569",
+              "isCore": true,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png"
+            },
+            {
+              "name": "崔斯特",
+              "heroId": "5564",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 5,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png"
+            },
+            {
+              "name": "布隆",
+              "heroId": "3552",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 3,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_braum.png"
+            },
+            {
+              "name": "德莱文",
+              "heroId": "4553",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 3,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_draven.png"
+            },
+            {
+              "name": "奥拉夫",
+              "heroId": "1558",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 1,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_olaf.png"
+            },
+            {
+              "name": "纳尔",
+              "heroId": "1551",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 1,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_gnar.png"
+            }
+          ]
+        },
+        {
           "id": "dataj-泽丽95",
           "datajCompId": "141",
           "name": "泽丽95",
           "tier": "D",
-          "avgPlace": 4.89,
+          "avgPlace": 4.95,
           "playRate": 0.02,
-          "winRate": 14.89,
-          "top4Rate": 42.02,
-          "sampleSize": 188,
+          "winRate": 15.18,
+          "top4Rate": 40.86,
+          "sampleSize": 257,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "泽丽",
@@ -3328,355 +3487,15 @@
           ]
         },
         {
-          "id": "dataj-他是电-他是光",
-          "datajCompId": "145",
-          "name": "他是电 他是光",
-          "tier": "D",
-          "avgPlace": 4.95,
-          "playRate": 0.06,
-          "winRate": 8.76,
-          "top4Rate": 41.75,
-          "sampleSize": 491,
-          "sampleSizeSource": "dataj-sampleCount",
-          "sourceCoreUnits": [
-            "凯南"
-          ],
-          "sourceFlexUnits": [
-            "蕾欧娜",
-            "赛娜",
-            "艾克",
-            "奎桑提",
-            "贾克斯",
-            "内瑟斯",
-            "莉莉娅"
-          ],
-          "sourceCarries": [
-            {
-              "name": "凯南",
-              "role": "carry",
-              "targetStars": 3,
-              "price": 1
-            }
-          ],
-          "sourceTraits": [
-            "护卫",
-            "真实伤害",
-            "心之钢"
-          ],
-          "sourceEquipmentIdsByHero": {
-            "凯南": [
-              "2042",
-              "2038",
-              "2039"
-            ],
-            "蕾欧娜": [
-              "2025",
-              "2028",
-              "2034"
-            ]
-          },
-          "sourceEquipmentNamesByHero": {
-            "凯南": [
-              "强袭者的链枷",
-              "珠光护手",
-              "正义之手"
-            ],
-            "蕾欧娜": [
-              "振奋盔甲",
-              "石像鬼石板甲",
-              "狂徒铠甲"
-            ]
-          },
-          "sourceEquipmentPicturesById": {
-            "2025": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
-            "2028": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
-            "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
-            "2038": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png",
-            "2039": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2039.png",
-            "2042": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/strikersflail.png"
-          },
-          "sourceEquipmentPicturesByName": {
-            "强袭者的链枷": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/strikersflail.png",
-            "珠光护手": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png",
-            "正义之手": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2039.png",
-            "振奋盔甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
-            "石像鬼石板甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
-            "狂徒铠甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png"
-          },
-          "sourceEquipmentNamesComplete": true,
-          "sourceEquipmentNameCoverage": {
-            "mapped": 6,
-            "total": 6
-          },
-          "sourceLineup": [
-            {
-              "name": "凯南",
-              "heroId": "1554",
-              "isCore": true,
-              "isCarry": true,
-              "isSubCarry": false,
-              "price": 1,
-              "targetStars": 3,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kennen.png"
-            },
-            {
-              "name": "蕾欧娜",
-              "heroId": "4559",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png"
-            },
-            {
-              "name": "赛娜",
-              "heroId": "3561",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 3,
-              "targetStars": null,
-              "picture": null
-            },
-            {
-              "name": "艾克",
-              "heroId": "3555",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 3,
-              "targetStars": null,
-              "picture": null
-            },
-            {
-              "name": "奎桑提",
-              "heroId": "3558",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 3,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png"
-            },
-            {
-              "name": "贾克斯",
-              "heroId": "2556",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 2,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jax.png"
-            },
-            {
-              "name": "内瑟斯",
-              "heroId": "2561",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 2,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png"
-            },
-            {
-              "name": "莉莉娅",
-              "heroId": "1556",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 1,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lillia.png"
-            }
-          ]
-        },
-        {
-          "id": "dataj-主宰花射",
-          "datajCompId": "152",
-          "name": "主宰花射",
-          "tier": "D",
-          "avgPlace": 4.91,
-          "playRate": 0.34,
-          "winRate": 7.23,
-          "top4Rate": 41.62,
-          "sampleSize": 2946,
-          "sampleSizeSource": "dataj-sampleCount",
-          "sourceCoreUnits": [
-            "薇恩",
-            "扎克",
-            "约里克"
-          ],
-          "sourceFlexUnits": [
-            "崔斯特",
-            "布隆",
-            "德莱文",
-            "奥拉夫",
-            "纳尔"
-          ],
-          "sourceCarries": [
-            {
-              "name": "薇恩",
-              "role": "carry",
-              "targetStars": null,
-              "price": 4
-            }
-          ],
-          "sourceTraits": [
-            "花式射手",
-            "主宰",
-            "五杀乐队",
-            "大触打击乐",
-            "探戈"
-          ],
-          "sourceEquipmentIdsByHero": {
-            "扎克": [
-              "2028",
-              "2025",
-              "2034"
-            ],
-            "约里克": [
-              "2028",
-              "2034",
-              "2025"
-            ],
-            "薇恩": [
-              "2010",
-              "2001",
-              "2037"
-            ]
-          },
-          "sourceEquipmentNamesByHero": {
-            "扎克": [
-              "石像鬼石板甲",
-              "振奋盔甲",
-              "狂徒铠甲"
-            ],
-            "约里克": [
-              "石像鬼石板甲",
-              "狂徒铠甲",
-              "振奋盔甲"
-            ],
-            "薇恩": [
-              "鬼索的狂暴之刃",
-              "无尽之刃",
-              "最后的轻语"
-            ]
-          },
-          "sourceEquipmentPicturesById": {
-            "2001": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
-            "2010": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png",
-            "2025": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
-            "2028": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
-            "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
-            "2037": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png"
-          },
-          "sourceEquipmentPicturesByName": {
-            "石像鬼石板甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
-            "振奋盔甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
-            "狂徒铠甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
-            "鬼索的狂暴之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png",
-            "无尽之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
-            "最后的轻语": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png"
-          },
-          "sourceEquipmentNamesComplete": true,
-          "sourceEquipmentNameCoverage": {
-            "mapped": 9,
-            "total": 9
-          },
-          "sourceLineup": [
-            {
-              "name": "薇恩",
-              "heroId": "4564",
-              "isCore": true,
-              "isCarry": true,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_vayne.png"
-            },
-            {
-              "name": "扎克",
-              "heroId": "4570",
-              "isCore": true,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": null
-            },
-            {
-              "name": "约里克",
-              "heroId": "4569",
-              "isCore": true,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png"
-            },
-            {
-              "name": "崔斯特",
-              "heroId": "5564",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 5,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png"
-            },
-            {
-              "name": "布隆",
-              "heroId": "3552",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 3,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_braum.png"
-            },
-            {
-              "name": "德莱文",
-              "heroId": "4553",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 3,
-              "targetStars": null,
-              "picture": null
-            },
-            {
-              "name": "奥拉夫",
-              "heroId": "1558",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 1,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_olaf.png"
-            },
-            {
-              "name": "纳尔",
-              "heroId": "1551",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 1,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_gnar.png"
-            }
-          ]
-        },
-        {
           "id": "dataj-真实伤害",
           "datajCompId": "151",
           "name": "真实伤害",
           "tier": "D",
-          "avgPlace": 4.96,
+          "avgPlace": 4.99,
           "playRate": 0.07,
-          "winRate": 12.41,
-          "top4Rate": 40.21,
-          "sampleSize": 572,
+          "winRate": 12.29,
+          "top4Rate": 40.1,
+          "sampleSize": 773,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [],
           "sourceFlexUnits": [
@@ -3865,15 +3684,196 @@
           ]
         },
         {
+          "id": "dataj-爆梗重拳",
+          "datajCompId": "142",
+          "name": "爆梗重拳",
+          "tier": "D",
+          "avgPlace": 4.63,
+          "playRate": 0,
+          "winRate": 12.5,
+          "top4Rate": 37.5,
+          "sampleSize": 8,
+          "sampleSizeSource": "dataj-sampleCount",
+          "sourceCoreUnits": [
+            "瑟提"
+          ],
+          "sourceFlexUnits": [
+            "厄斐琉斯",
+            "蕾欧娜",
+            "拉露恩",
+            "永恩",
+            "奎桑提",
+            "伊泽瑞尔",
+            "凯隐"
+          ],
+          "sourceCarries": [
+            {
+              "name": "瑟提",
+              "role": "carry",
+              "targetStars": 3,
+              "price": 1
+            }
+          ],
+          "sourceTraits": [
+            "心之钢",
+            "护卫",
+            "经纪人",
+            "舞者"
+          ],
+          "sourceEquipmentIdsByHero": {
+            "瑟提": [
+              "2001",
+              "2039",
+              "2042"
+            ],
+            "蕾欧娜": [
+              "2028",
+              "2034",
+              "2025"
+            ],
+            "厄斐琉斯": [
+              "2010",
+              "2037",
+              "2009"
+            ]
+          },
+          "sourceEquipmentNamesByHero": {
+            "瑟提": [
+              "无尽之刃",
+              "正义之手",
+              "强袭者的链枷"
+            ],
+            "蕾欧娜": [
+              "石像鬼石板甲",
+              "狂徒铠甲",
+              "振奋盔甲"
+            ],
+            "厄斐琉斯": [
+              "鬼索的狂暴之刃",
+              "最后的轻语",
+              "红霸符"
+            ]
+          },
+          "sourceEquipmentPicturesById": {
+            "2001": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
+            "2009": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2009.png",
+            "2010": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png",
+            "2025": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
+            "2028": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
+            "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
+            "2037": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png",
+            "2039": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2039.png",
+            "2042": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/strikersflail.png"
+          },
+          "sourceEquipmentPicturesByName": {
+            "无尽之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
+            "正义之手": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2039.png",
+            "强袭者的链枷": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/strikersflail.png",
+            "石像鬼石板甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
+            "狂徒铠甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
+            "振奋盔甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
+            "鬼索的狂暴之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png",
+            "最后的轻语": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png",
+            "红霸符": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2009.png"
+          },
+          "sourceEquipmentNamesComplete": true,
+          "sourceEquipmentNameCoverage": {
+            "mapped": 9,
+            "total": 9
+          },
+          "sourceLineup": [
+            {
+              "name": "瑟提",
+              "heroId": "1566",
+              "isCore": true,
+              "isCarry": true,
+              "isSubCarry": false,
+              "price": 1,
+              "targetStars": 3,
+              "picture": null
+            },
+            {
+              "name": "厄斐琉斯",
+              "heroId": "5552",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 5,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aphelios.png"
+            },
+            {
+              "name": "蕾欧娜",
+              "heroId": "4559",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png"
+            },
+            {
+              "name": "拉露恩",
+              "heroId": "3550",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": null
+            },
+            {
+              "name": "永恩",
+              "heroId": "4568",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png"
+            },
+            {
+              "name": "奎桑提",
+              "heroId": "3558",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 3,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png"
+            },
+            {
+              "name": "伊泽瑞尔",
+              "heroId": "2553",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 2,
+              "targetStars": null,
+              "picture": null
+            },
+            {
+              "name": "凯隐",
+              "heroId": "1553",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 1,
+              "targetStars": null,
+              "picture": null
+            }
+          ]
+        },
+        {
           "id": "dataj-举高点提伯斯我看不到舞台",
           "datajCompId": "148",
           "name": "举高点，提伯斯！我看不到舞台",
           "tier": "D",
-          "avgPlace": 5.02,
+          "avgPlace": 5.11,
           "playRate": 0.01,
-          "winRate": 5.38,
-          "top4Rate": 39.78,
-          "sampleSize": 93,
+          "winRate": 4.42,
+          "top4Rate": 37.17,
+          "sampleSize": 113,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "安妮",
@@ -4061,11 +4061,11 @@
           "datajCompId": "130",
           "name": "天才玛尔扎哈",
           "tier": "D",
-          "avgPlace": 5.11,
+          "avgPlace": 5.14,
           "playRate": 0.04,
-          "winRate": 4.68,
-          "top4Rate": 35.84,
-          "sampleSize": 385,
+          "winRate": 4.92,
+          "top4Rate": 35.86,
+          "sampleSize": 488,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "玛尔扎哈",
@@ -4250,15 +4250,600 @@
           ]
         },
         {
+          "id": "dataj-古典乐烬",
+          "datajCompId": "131",
+          "name": "古典乐烬",
+          "tier": "D",
+          "avgPlace": 5.37,
+          "playRate": 0.02,
+          "winRate": 7.2,
+          "top4Rate": 33.47,
+          "sampleSize": 236,
+          "sampleSizeSource": "dataj-sampleCount",
+          "sourceCoreUnits": [
+            "烬",
+            "弗拉基米尔",
+            "锤石"
+          ],
+          "sourceFlexUnits": [
+            "史密奇",
+            "梅尔",
+            "奎桑提",
+            "加里奥",
+            "卢锡安",
+            "内瑟斯"
+          ],
+          "sourceCarries": [
+            {
+              "name": "烬",
+              "role": "carry",
+              "targetStars": null,
+              "price": 4
+            },
+            {
+              "name": "弗拉基米尔",
+              "role": "subcarry",
+              "targetStars": null,
+              "price": 5
+            }
+          ],
+          "sourceTraits": [
+            "古典乐",
+            "爵士乐",
+            "安可",
+            "法师",
+            "护卫",
+            "主唱",
+            "心之钢",
+            "R&B"
+          ],
+          "sourceEquipmentIdsByHero": {
+            "锤石": [
+              "2018",
+              "2034",
+              "2028"
+            ],
+            "烬": [
+              "2045",
+              "2037",
+              "2001"
+            ],
+            "弗拉基米尔": [
+              "2011",
+              "2022",
+              "2020"
+            ]
+          },
+          "sourceEquipmentNamesByHero": {
+            "锤石": [
+              "冕卫",
+              "狂徒铠甲",
+              "石像鬼石板甲"
+            ],
+            "烬": [
+              "锐利之刃",
+              "最后的轻语",
+              "无尽之刃"
+            ],
+            "弗拉基米尔": [
+              "虚空之杖",
+              "蓝霸符",
+              "莫雷洛秘典"
+            ]
+          },
+          "sourceEquipmentPicturesById": {
+            "2001": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
+            "2011": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
+            "2018": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/crownguard.png",
+            "2020": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
+            "2022": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2222.png",
+            "2028": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
+            "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
+            "2037": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png",
+            "2045": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2045.png"
+          },
+          "sourceEquipmentPicturesByName": {
+            "冕卫": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/crownguard.png",
+            "狂徒铠甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
+            "石像鬼石板甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
+            "锐利之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2045.png",
+            "最后的轻语": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png",
+            "无尽之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
+            "虚空之杖": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
+            "蓝霸符": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2222.png",
+            "莫雷洛秘典": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png"
+          },
+          "sourceEquipmentNamesComplete": true,
+          "sourceEquipmentNameCoverage": {
+            "mapped": 9,
+            "total": 9
+          },
+          "sourceLineup": [
+            {
+              "name": "烬",
+              "heroId": "4556",
+              "isCore": true,
+              "isCarry": true,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": null
+            },
+            {
+              "name": "弗拉基米尔",
+              "heroId": "5566",
+              "isCore": true,
+              "isCarry": false,
+              "isSubCarry": true,
+              "price": 5,
+              "targetStars": null,
+              "picture": null
+            },
+            {
+              "name": "锤石",
+              "heroId": "4563",
+              "isCore": true,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": null
+            },
+            {
+              "name": "史密奇",
+              "heroId": "7552",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 5,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png"
+            },
+            {
+              "name": "梅尔",
+              "heroId": "4561",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png"
+            },
+            {
+              "name": "奎桑提",
+              "heroId": "3558",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 3,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png"
+            },
+            {
+              "name": "加里奥",
+              "heroId": "3557",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 3,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png"
+            },
+            {
+              "name": "卢锡安",
+              "heroId": "2558",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 2,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lucian.png"
+            },
+            {
+              "name": "内瑟斯",
+              "heroId": "2561",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 2,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png"
+            }
+          ]
+        },
+        {
+          "id": "dataj-kda阿狸",
+          "datajCompId": "135",
+          "name": "K/DA阿狸",
+          "tier": "D",
+          "avgPlace": 4.87,
+          "playRate": 0,
+          "winRate": 20,
+          "top4Rate": 33.33,
+          "sampleSize": 15,
+          "sampleSizeSource": "dataj-sampleCount",
+          "sourceCoreUnits": [],
+          "sourceFlexUnits": [
+            "阿卡丽",
+            "蕾欧娜",
+            "阿狸",
+            "盖伦",
+            "伊芙琳",
+            "卡莎",
+            "古拉加斯",
+            "莉莉娅",
+            "妮蔻"
+          ],
+          "sourceCarries": [],
+          "sourceTraits": [
+            "K/DA",
+            "编舞师",
+            "护卫",
+            "合成器浪潮"
+          ],
+          "sourceEquipmentIdsByHero": {
+            "阿卡丽": [
+              "2005",
+              "2001",
+              "2039"
+            ],
+            "蕾欧娜": [
+              "2028",
+              "2034",
+              "2025"
+            ],
+            "阿狸": [
+              "2004",
+              "2016",
+              "2038"
+            ],
+            "伊芙琳": [
+              "2020",
+              "2011"
+            ]
+          },
+          "sourceEquipmentNamesByHero": {
+            "阿卡丽": [
+              "夜之锋刃",
+              "无尽之刃",
+              "正义之手"
+            ],
+            "蕾欧娜": [
+              "石像鬼石板甲",
+              "狂徒铠甲",
+              "振奋盔甲"
+            ],
+            "阿狸": [
+              "朔极之矛",
+              "班克斯的魔法帽",
+              "珠光护手"
+            ],
+            "伊芙琳": [
+              "莫雷洛秘典",
+              "虚空之杖"
+            ]
+          },
+          "sourceEquipmentPicturesById": {
+            "2001": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
+            "2004": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png",
+            "2005": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2005.png",
+            "2011": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
+            "2016": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2016.png",
+            "2020": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
+            "2025": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
+            "2028": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
+            "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
+            "2038": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png",
+            "2039": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2039.png"
+          },
+          "sourceEquipmentPicturesByName": {
+            "夜之锋刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2005.png",
+            "无尽之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
+            "正义之手": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2039.png",
+            "石像鬼石板甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
+            "狂徒铠甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
+            "振奋盔甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
+            "朔极之矛": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png",
+            "班克斯的魔法帽": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2016.png",
+            "珠光护手": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png",
+            "莫雷洛秘典": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
+            "虚空之杖": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png"
+          },
+          "sourceEquipmentNamesComplete": true,
+          "sourceEquipmentNameCoverage": {
+            "mapped": 11,
+            "total": 11
+          },
+          "sourceLineup": [
+            {
+              "name": "阿卡丽",
+              "heroId": "5550",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 5,
+              "targetStars": null,
+              "picture": null
+            },
+            {
+              "name": "蕾欧娜",
+              "heroId": "4559",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png"
+            },
+            {
+              "name": "阿狸",
+              "heroId": "4550",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ahri.png"
+            },
+            {
+              "name": "盖伦",
+              "heroId": "4554",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png"
+            },
+            {
+              "name": "伊芙琳",
+              "heroId": "3556",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 3,
+              "targetStars": null,
+              "picture": null
+            },
+            {
+              "name": "卡莎",
+              "heroId": "3559",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 3,
+              "targetStars": null,
+              "picture": null
+            },
+            {
+              "name": "古拉加斯",
+              "heroId": "2554",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 2,
+              "targetStars": null,
+              "picture": null
+            },
+            {
+              "name": "莉莉娅",
+              "heroId": "1556",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 1,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lillia.png"
+            },
+            {
+              "name": "妮蔻",
+              "heroId": "1557",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 1,
+              "targetStars": null,
+              "picture": null
+            }
+          ]
+        },
+        {
+          "id": "dataj-狂斧渐强音",
+          "datajCompId": "144",
+          "name": "狂斧渐强音",
+          "tier": "D",
+          "avgPlace": 5.36,
+          "playRate": 0,
+          "winRate": 3.03,
+          "top4Rate": 33.33,
+          "sampleSize": 33,
+          "sampleSizeSource": "dataj-sampleCount",
+          "sourceCoreUnits": [
+            "奥拉夫",
+            "卡尔萨斯",
+            "塔里克"
+          ],
+          "sourceFlexUnits": [
+            "约里克",
+            "扎克",
+            "格雷福斯",
+            "布隆",
+            "安妮"
+          ],
+          "sourceCarries": [
+            {
+              "name": "奥拉夫",
+              "role": "carry",
+              "targetStars": 3,
+              "price": 1
+            },
+            {
+              "name": "卡尔萨斯",
+              "role": "subcarry",
+              "targetStars": 3,
+              "price": 2
+            }
+          ],
+          "sourceTraits": [
+            "主宰",
+            "海之歌",
+            "五杀乐队",
+            "法师"
+          ],
+          "sourceEquipmentIdsByHero": {
+            "奥拉夫": [
+              "2013",
+              "2001",
+              "2010"
+            ],
+            "塔里克": [
+              "2034",
+              "2032",
+              "2029"
+            ],
+            "卡尔萨斯": [
+              "2011",
+              "2004",
+              "2038"
+            ]
+          },
+          "sourceEquipmentNamesByHero": {
+            "奥拉夫": [
+              "海妖之怒",
+              "无尽之刃",
+              "鬼索的狂暴之刃"
+            ],
+            "塔里克": [
+              "狂徒铠甲",
+              "薄暮法袍",
+              "日炎斗篷"
+            ],
+            "卡尔萨斯": [
+              "虚空之杖",
+              "朔极之矛",
+              "珠光护手"
+            ]
+          },
+          "sourceEquipmentPicturesById": {
+            "2001": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
+            "2004": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png",
+            "2010": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png",
+            "2011": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
+            "2013": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/krakensfury.png",
+            "2029": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2329.png",
+            "2032": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/evenshroud.png",
+            "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
+            "2038": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png"
+          },
+          "sourceEquipmentPicturesByName": {
+            "海妖之怒": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/krakensfury.png",
+            "无尽之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
+            "鬼索的狂暴之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png",
+            "狂徒铠甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
+            "薄暮法袍": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/evenshroud.png",
+            "日炎斗篷": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2329.png",
+            "虚空之杖": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
+            "朔极之矛": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png",
+            "珠光护手": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png"
+          },
+          "sourceEquipmentNamesComplete": true,
+          "sourceEquipmentNameCoverage": {
+            "mapped": 9,
+            "total": 9
+          },
+          "sourceLineup": [
+            {
+              "name": "奥拉夫",
+              "heroId": "1558",
+              "isCore": true,
+              "isCarry": true,
+              "isSubCarry": false,
+              "price": 1,
+              "targetStars": 3,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_olaf.png"
+            },
+            {
+              "name": "卡尔萨斯",
+              "heroId": "2557",
+              "isCore": true,
+              "isCarry": false,
+              "isSubCarry": true,
+              "price": 2,
+              "targetStars": 3,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_karthus.png"
+            },
+            {
+              "name": "塔里克",
+              "heroId": "1560",
+              "isCore": true,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 1,
+              "targetStars": 3,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_taric.png"
+            },
+            {
+              "name": "约里克",
+              "heroId": "4569",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png"
+            },
+            {
+              "name": "扎克",
+              "heroId": "4570",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_zac.png"
+            },
+            {
+              "name": "格雷福斯",
+              "heroId": "4555",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": null
+            },
+            {
+              "name": "布隆",
+              "heroId": "3552",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 3,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_braum.png"
+            },
+            {
+              "name": "安妮",
+              "heroId": "2550",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 2,
+              "targetStars": null,
+              "picture": null
+            }
+          ]
+        },
+        {
           "id": "dataj-摇滚vn",
           "datajCompId": "136",
           "name": "摇滚VN",
           "tier": "D",
-          "avgPlace": 5.23,
+          "avgPlace": 5.38,
           "playRate": 0.01,
-          "winRate": 1.37,
-          "top4Rate": 34.25,
-          "sampleSize": 73,
+          "winRate": 0.97,
+          "top4Rate": 30.1,
+          "sampleSize": 103,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "薇恩",
@@ -4473,217 +5058,15 @@
           ]
         },
         {
-          "id": "dataj-古典乐烬",
-          "datajCompId": "131",
-          "name": "古典乐烬",
-          "tier": "D",
-          "avgPlace": 5.4,
-          "playRate": 0.02,
-          "winRate": 5.78,
-          "top4Rate": 32.95,
-          "sampleSize": 173,
-          "sampleSizeSource": "dataj-sampleCount",
-          "sourceCoreUnits": [
-            "烬",
-            "弗拉基米尔",
-            "锤石"
-          ],
-          "sourceFlexUnits": [
-            "史密奇",
-            "梅尔",
-            "奎桑提",
-            "加里奥",
-            "卢锡安",
-            "内瑟斯"
-          ],
-          "sourceCarries": [
-            {
-              "name": "烬",
-              "role": "carry",
-              "targetStars": null,
-              "price": 4
-            },
-            {
-              "name": "弗拉基米尔",
-              "role": "subcarry",
-              "targetStars": null,
-              "price": 5
-            }
-          ],
-          "sourceTraits": [
-            "古典乐",
-            "爵士乐",
-            "安可",
-            "法师",
-            "护卫",
-            "主唱",
-            "心之钢",
-            "R&B"
-          ],
-          "sourceEquipmentIdsByHero": {
-            "锤石": [
-              "2018",
-              "2034",
-              "2028"
-            ],
-            "烬": [
-              "2045",
-              "2037",
-              "2001"
-            ],
-            "弗拉基米尔": [
-              "2011",
-              "2022",
-              "2020"
-            ]
-          },
-          "sourceEquipmentNamesByHero": {
-            "锤石": [
-              "冕卫",
-              "狂徒铠甲",
-              "石像鬼石板甲"
-            ],
-            "烬": [
-              "锐利之刃",
-              "最后的轻语",
-              "无尽之刃"
-            ],
-            "弗拉基米尔": [
-              "虚空之杖",
-              "蓝霸符",
-              "莫雷洛秘典"
-            ]
-          },
-          "sourceEquipmentPicturesById": {
-            "2001": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
-            "2011": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
-            "2018": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/crownguard.png",
-            "2020": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
-            "2022": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2222.png",
-            "2028": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
-            "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
-            "2037": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png",
-            "2045": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2045.png"
-          },
-          "sourceEquipmentPicturesByName": {
-            "冕卫": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/crownguard.png",
-            "狂徒铠甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
-            "石像鬼石板甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
-            "锐利之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2045.png",
-            "最后的轻语": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png",
-            "无尽之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
-            "虚空之杖": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
-            "蓝霸符": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2222.png",
-            "莫雷洛秘典": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png"
-          },
-          "sourceEquipmentNamesComplete": true,
-          "sourceEquipmentNameCoverage": {
-            "mapped": 9,
-            "total": 9
-          },
-          "sourceLineup": [
-            {
-              "name": "烬",
-              "heroId": "4556",
-              "isCore": true,
-              "isCarry": true,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": null
-            },
-            {
-              "name": "弗拉基米尔",
-              "heroId": "5566",
-              "isCore": true,
-              "isCarry": false,
-              "isSubCarry": true,
-              "price": 5,
-              "targetStars": null,
-              "picture": null
-            },
-            {
-              "name": "锤石",
-              "heroId": "4563",
-              "isCore": true,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": null
-            },
-            {
-              "name": "史密奇",
-              "heroId": "7552",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 5,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png"
-            },
-            {
-              "name": "梅尔",
-              "heroId": "4561",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png"
-            },
-            {
-              "name": "奎桑提",
-              "heroId": "3558",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 3,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png"
-            },
-            {
-              "name": "加里奥",
-              "heroId": "3557",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 3,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png"
-            },
-            {
-              "name": "卢锡安",
-              "heroId": "2558",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 2,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lucian.png"
-            },
-            {
-              "name": "内瑟斯",
-              "heroId": "2561",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 2,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png"
-            }
-          ]
-        },
-        {
           "id": "dataj-赌妮蔻",
           "datajCompId": "125",
           "name": "赌妮蔻",
           "tier": "D",
-          "avgPlace": 5.59,
+          "avgPlace": 5.58,
           "playRate": 0.02,
           "winRate": 3.95,
-          "top4Rate": 30.51,
-          "sampleSize": 177,
+          "top4Rate": 29.39,
+          "sampleSize": 228,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "妮蔻",
@@ -4876,11 +5259,11 @@
           "datajCompId": "158",
           "name": "编舞阿狸",
           "tier": "D",
-          "avgPlace": 5.51,
+          "avgPlace": 5.58,
           "playRate": 0.03,
-          "winRate": 7.97,
-          "top4Rate": 29.08,
-          "sampleSize": 251,
+          "winRate": 7.67,
+          "top4Rate": 27.91,
+          "sampleSize": 326,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "阿狸",
@@ -5061,202 +5444,15 @@
           ]
         },
         {
-          "id": "dataj-狂斧渐强音",
-          "datajCompId": "144",
-          "name": "狂斧渐强音",
-          "tier": "D",
-          "avgPlace": 5.56,
-          "playRate": 0,
-          "winRate": 4,
-          "top4Rate": 28,
-          "sampleSize": 25,
-          "sampleSizeSource": "dataj-sampleCount",
-          "sourceCoreUnits": [
-            "奥拉夫",
-            "卡尔萨斯",
-            "塔里克"
-          ],
-          "sourceFlexUnits": [
-            "约里克",
-            "扎克",
-            "格雷福斯",
-            "布隆",
-            "安妮"
-          ],
-          "sourceCarries": [
-            {
-              "name": "奥拉夫",
-              "role": "carry",
-              "targetStars": 3,
-              "price": 1
-            },
-            {
-              "name": "卡尔萨斯",
-              "role": "subcarry",
-              "targetStars": 3,
-              "price": 2
-            }
-          ],
-          "sourceTraits": [
-            "主宰",
-            "海之歌",
-            "五杀乐队",
-            "法师"
-          ],
-          "sourceEquipmentIdsByHero": {
-            "奥拉夫": [
-              "2013",
-              "2001",
-              "2010"
-            ],
-            "塔里克": [
-              "2034",
-              "2032",
-              "2029"
-            ],
-            "卡尔萨斯": [
-              "2011",
-              "2004",
-              "2038"
-            ]
-          },
-          "sourceEquipmentNamesByHero": {
-            "奥拉夫": [
-              "海妖之怒",
-              "无尽之刃",
-              "鬼索的狂暴之刃"
-            ],
-            "塔里克": [
-              "狂徒铠甲",
-              "薄暮法袍",
-              "日炎斗篷"
-            ],
-            "卡尔萨斯": [
-              "虚空之杖",
-              "朔极之矛",
-              "珠光护手"
-            ]
-          },
-          "sourceEquipmentPicturesById": {
-            "2001": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
-            "2004": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png",
-            "2010": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png",
-            "2011": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
-            "2013": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/krakensfury.png",
-            "2029": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2329.png",
-            "2032": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/evenshroud.png",
-            "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
-            "2038": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png"
-          },
-          "sourceEquipmentPicturesByName": {
-            "海妖之怒": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/krakensfury.png",
-            "无尽之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
-            "鬼索的狂暴之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png",
-            "狂徒铠甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
-            "薄暮法袍": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/evenshroud.png",
-            "日炎斗篷": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2329.png",
-            "虚空之杖": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
-            "朔极之矛": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png",
-            "珠光护手": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png"
-          },
-          "sourceEquipmentNamesComplete": true,
-          "sourceEquipmentNameCoverage": {
-            "mapped": 9,
-            "total": 9
-          },
-          "sourceLineup": [
-            {
-              "name": "奥拉夫",
-              "heroId": "1558",
-              "isCore": true,
-              "isCarry": true,
-              "isSubCarry": false,
-              "price": 1,
-              "targetStars": 3,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_olaf.png"
-            },
-            {
-              "name": "卡尔萨斯",
-              "heroId": "2557",
-              "isCore": true,
-              "isCarry": false,
-              "isSubCarry": true,
-              "price": 2,
-              "targetStars": 3,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_karthus.png"
-            },
-            {
-              "name": "塔里克",
-              "heroId": "1560",
-              "isCore": true,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 1,
-              "targetStars": 3,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_taric.png"
-            },
-            {
-              "name": "约里克",
-              "heroId": "4569",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png"
-            },
-            {
-              "name": "扎克",
-              "heroId": "4570",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": null
-            },
-            {
-              "name": "格雷福斯",
-              "heroId": "4555",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": null
-            },
-            {
-              "name": "布隆",
-              "heroId": "3552",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 3,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_braum.png"
-            },
-            {
-              "name": "安妮",
-              "heroId": "2550",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 2,
-              "targetStars": null,
-              "picture": null
-            }
-          ]
-        },
-        {
           "id": "dataj-救生员值班中",
           "datajCompId": "146",
           "name": "救生员值班中",
           "tier": "D",
-          "avgPlace": 5.4,
+          "avgPlace": 5.39,
           "playRate": 0.01,
-          "winRate": 5.88,
-          "top4Rate": 27.06,
-          "sampleSize": 85,
+          "winRate": 4.59,
+          "top4Rate": 27.52,
+          "sampleSize": 109,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "雷克顿",
@@ -5382,7 +5578,7 @@
               "isSubCarry": false,
               "price": 4,
               "targetStars": null,
-              "picture": null
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_zac.png"
             },
             {
               "name": "格雷福斯",
@@ -5457,211 +5653,15 @@
           ]
         },
         {
-          "id": "dataj-kda阿狸",
-          "datajCompId": "135",
-          "name": "K/DA阿狸",
-          "tier": "D",
-          "avgPlace": 5.23,
-          "playRate": 0,
-          "winRate": 23.08,
-          "top4Rate": 23.08,
-          "sampleSize": 13,
-          "sampleSizeSource": "dataj-sampleCount",
-          "sourceCoreUnits": [],
-          "sourceFlexUnits": [
-            "阿卡丽",
-            "蕾欧娜",
-            "阿狸",
-            "盖伦",
-            "伊芙琳",
-            "卡莎",
-            "古拉加斯",
-            "莉莉娅",
-            "妮蔻"
-          ],
-          "sourceCarries": [],
-          "sourceTraits": [
-            "K/DA",
-            "编舞师",
-            "护卫",
-            "合成器浪潮"
-          ],
-          "sourceEquipmentIdsByHero": {
-            "阿卡丽": [
-              "2005",
-              "2001",
-              "2039"
-            ],
-            "蕾欧娜": [
-              "2028",
-              "2034",
-              "2025"
-            ],
-            "阿狸": [
-              "2004",
-              "2016",
-              "2038"
-            ],
-            "伊芙琳": [
-              "2020",
-              "2011"
-            ]
-          },
-          "sourceEquipmentNamesByHero": {
-            "阿卡丽": [
-              "夜之锋刃",
-              "无尽之刃",
-              "正义之手"
-            ],
-            "蕾欧娜": [
-              "石像鬼石板甲",
-              "狂徒铠甲",
-              "振奋盔甲"
-            ],
-            "阿狸": [
-              "朔极之矛",
-              "班克斯的魔法帽",
-              "珠光护手"
-            ],
-            "伊芙琳": [
-              "莫雷洛秘典",
-              "虚空之杖"
-            ]
-          },
-          "sourceEquipmentPicturesById": {
-            "2001": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
-            "2004": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png",
-            "2005": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2005.png",
-            "2011": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
-            "2016": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2016.png",
-            "2020": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
-            "2025": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
-            "2028": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
-            "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
-            "2038": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png",
-            "2039": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2039.png"
-          },
-          "sourceEquipmentPicturesByName": {
-            "夜之锋刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2005.png",
-            "无尽之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
-            "正义之手": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2039.png",
-            "石像鬼石板甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
-            "狂徒铠甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
-            "振奋盔甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
-            "朔极之矛": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png",
-            "班克斯的魔法帽": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2016.png",
-            "珠光护手": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png",
-            "莫雷洛秘典": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
-            "虚空之杖": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png"
-          },
-          "sourceEquipmentNamesComplete": true,
-          "sourceEquipmentNameCoverage": {
-            "mapped": 11,
-            "total": 11
-          },
-          "sourceLineup": [
-            {
-              "name": "阿卡丽",
-              "heroId": "5550",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 5,
-              "targetStars": null,
-              "picture": null
-            },
-            {
-              "name": "蕾欧娜",
-              "heroId": "4559",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png"
-            },
-            {
-              "name": "阿狸",
-              "heroId": "4550",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ahri.png"
-            },
-            {
-              "name": "盖伦",
-              "heroId": "4554",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png"
-            },
-            {
-              "name": "伊芙琳",
-              "heroId": "3556",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 3,
-              "targetStars": null,
-              "picture": null
-            },
-            {
-              "name": "卡莎",
-              "heroId": "3559",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 3,
-              "targetStars": null,
-              "picture": null
-            },
-            {
-              "name": "古拉加斯",
-              "heroId": "2554",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 2,
-              "targetStars": null,
-              "picture": null
-            },
-            {
-              "name": "莉莉娅",
-              "heroId": "1556",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 1,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lillia.png"
-            },
-            {
-              "name": "妮蔻",
-              "heroId": "1557",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 1,
-              "targetStars": null,
-              "picture": null
-            }
-          ]
-        },
-        {
           "id": "dataj-赌德莱文",
           "datajCompId": "128",
           "name": "赌德莱文",
           "tier": "D",
-          "avgPlace": 5.9,
+          "avgPlace": 6.03,
           "playRate": 0.01,
-          "winRate": 3.85,
-          "top4Rate": 21.15,
-          "sampleSize": 52,
+          "winRate": 3.13,
+          "top4Rate": 18.75,
+          "sampleSize": 64,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "德莱文",
@@ -5764,7 +5764,7 @@
               "isSubCarry": false,
               "price": 3,
               "targetStars": 3,
-              "picture": null
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_draven.png"
             },
             {
               "name": "卡莎",
@@ -5843,11 +5843,11 @@
           "datajCompId": "147",
           "name": "齿痕",
           "tier": "D",
-          "avgPlace": 6.06,
+          "avgPlace": 5.96,
           "playRate": 0,
           "winRate": 0,
-          "top4Rate": 16.67,
-          "sampleSize": 18,
+          "top4Rate": 17.86,
+          "sampleSize": 28,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "伊莉丝",
@@ -6032,103 +6032,105 @@
           ]
         },
         {
-          "id": "dataj-我又蹦又唱",
-          "datajCompId": "143",
-          "name": "我又蹦又唱",
+          "id": "dataj-赌ez",
+          "datajCompId": "127",
+          "name": "赌EZ",
           "tier": "D",
-          "avgPlace": 6.2,
+          "avgPlace": 6.63,
           "playRate": 0,
-          "winRate": 10,
-          "top4Rate": 10,
-          "sampleSize": 10,
+          "winRate": 0,
+          "top4Rate": 12.5,
+          "sampleSize": 8,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
-            "莉莉娅",
-            "妮蔻"
+            "伊泽瑞尔",
+            "卢锡安",
+            "内瑟斯"
           ],
           "sourceFlexUnits": [
-            "阿卡丽",
-            "蕾欧娜",
-            "阿狸",
-            "艾克",
-            "伊芙琳",
-            "古拉加斯"
+            "烬",
+            "悠米",
+            "奎桑提",
+            "加里奥",
+            "瑟提"
           ],
           "sourceCarries": [
             {
-              "name": "莉莉娅",
+              "name": "伊泽瑞尔",
               "role": "carry",
               "targetStars": 3,
-              "price": 1
+              "price": 2
             },
             {
-              "name": "妮蔻",
+              "name": "卢锡安",
               "role": "subcarry",
               "targetStars": 3,
-              "price": 1
+              "price": 2
             }
           ],
           "sourceTraits": [
-            "K/DA",
+            "安可",
+            "心之钢",
+            "古典乐",
             "护卫",
-            "天才",
-            "主宰"
+            "爵士乐",
+            "主唱"
           ],
           "sourceEquipmentIdsByHero": {
-            "莉莉娅": [
-              "2006",
-              "2017",
-              "2012"
+            "伊泽瑞尔": [
+              "2001",
+              "2022",
+              "2045"
             ],
-            "妮蔻": [
-              "2020",
-              "2011",
-              "2004"
+            "卢锡安": [
+              "2004",
+              "2037",
+              "2009"
             ],
-            "蕾欧娜": [
+            "内瑟斯": [
+              "2028",
               "2034",
-              "2025",
-              "2028"
+              "2018"
             ]
           },
           "sourceEquipmentNamesByHero": {
-            "莉莉娅": [
-              "汲取剑",
-              "大天使之杖",
-              "泰坦的坚决"
+            "伊泽瑞尔": [
+              "无尽之刃",
+              "蓝霸符",
+              "锐利之刃"
             ],
-            "妮蔻": [
-              "莫雷洛秘典",
-              "虚空之杖",
-              "朔极之矛"
+            "卢锡安": [
+              "朔极之矛",
+              "最后的轻语",
+              "红霸符"
             ],
-            "蕾欧娜": [
+            "内瑟斯": [
+              "石像鬼石板甲",
               "狂徒铠甲",
-              "振奋盔甲",
-              "石像鬼石板甲"
+              "冕卫"
             ]
           },
           "sourceEquipmentPicturesById": {
+            "2001": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
             "2004": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png",
-            "2006": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2006.png",
-            "2011": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
-            "2012": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2052.png",
-            "2017": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2017.png",
-            "2020": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
-            "2025": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
+            "2009": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2009.png",
+            "2018": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/crownguard.png",
+            "2022": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2222.png",
             "2028": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
-            "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png"
+            "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
+            "2037": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png",
+            "2045": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2045.png"
           },
           "sourceEquipmentPicturesByName": {
-            "汲取剑": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2006.png",
-            "大天使之杖": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2017.png",
-            "泰坦的坚决": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2052.png",
-            "莫雷洛秘典": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
-            "虚空之杖": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
+            "无尽之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
+            "蓝霸符": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2222.png",
+            "锐利之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2045.png",
             "朔极之矛": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png",
+            "最后的轻语": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png",
+            "红霸符": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2009.png",
+            "石像鬼石板甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
             "狂徒铠甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
-            "振奋盔甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
-            "石像鬼石板甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png"
+            "冕卫": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/crownguard.png"
           },
           "sourceEquipmentNamesComplete": true,
           "sourceEquipmentNameCoverage": {
@@ -6137,82 +6139,82 @@
           },
           "sourceLineup": [
             {
-              "name": "莉莉娅",
-              "heroId": "1556",
+              "name": "伊泽瑞尔",
+              "heroId": "2553",
               "isCore": true,
               "isCarry": true,
               "isSubCarry": false,
-              "price": 1,
+              "price": 2,
               "targetStars": 3,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lillia.png"
+              "picture": null
             },
             {
-              "name": "妮蔻",
-              "heroId": "1557",
+              "name": "卢锡安",
+              "heroId": "2558",
               "isCore": true,
               "isCarry": false,
               "isSubCarry": true,
-              "price": 1,
+              "price": 2,
               "targetStars": 3,
-              "picture": null
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lucian.png"
             },
             {
-              "name": "阿卡丽",
-              "heroId": "5550",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 5,
-              "targetStars": null,
-              "picture": null
-            },
-            {
-              "name": "蕾欧娜",
-              "heroId": "4559",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png"
-            },
-            {
-              "name": "阿狸",
-              "heroId": "4550",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 4,
-              "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ahri.png"
-            },
-            {
-              "name": "艾克",
-              "heroId": "3555",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 3,
-              "targetStars": null,
-              "picture": null
-            },
-            {
-              "name": "伊芙琳",
-              "heroId": "3556",
-              "isCore": false,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 3,
-              "targetStars": null,
-              "picture": null
-            },
-            {
-              "name": "古拉加斯",
-              "heroId": "2554",
-              "isCore": false,
+              "name": "内瑟斯",
+              "heroId": "2561",
+              "isCore": true,
               "isCarry": false,
               "isSubCarry": false,
               "price": 2,
+              "targetStars": 3,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png"
+            },
+            {
+              "name": "烬",
+              "heroId": "4556",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": null
+            },
+            {
+              "name": "悠米",
+              "heroId": "3567",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": null
+            },
+            {
+              "name": "奎桑提",
+              "heroId": "3558",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 3,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png"
+            },
+            {
+              "name": "加里奥",
+              "heroId": "3557",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 3,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png"
+            },
+            {
+              "name": "瑟提",
+              "heroId": "1559",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 1,
               "targetStars": null,
               "picture": null
             }
@@ -6223,11 +6225,11 @@
           "datajCompId": "133",
           "name": "兔兔牛牛",
           "tier": "D",
-          "avgPlace": 7.21,
+          "avgPlace": 6.68,
           "playRate": 0,
           "winRate": 0,
-          "top4Rate": 5.26,
-          "sampleSize": 19,
+          "top4Rate": 10.71,
+          "sampleSize": 28,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
             "阿萝拉",
@@ -6447,105 +6449,103 @@
           ]
         },
         {
-          "id": "dataj-赌ez",
-          "datajCompId": "127",
-          "name": "赌EZ",
+          "id": "dataj-我又蹦又唱",
+          "datajCompId": "143",
+          "name": "我又蹦又唱",
           "tier": "D",
-          "avgPlace": 7,
+          "avgPlace": 6.36,
           "playRate": 0,
-          "winRate": 0,
-          "top4Rate": 0,
-          "sampleSize": 7,
+          "winRate": 9.09,
+          "top4Rate": 9.09,
+          "sampleSize": 11,
           "sampleSizeSource": "dataj-sampleCount",
           "sourceCoreUnits": [
-            "伊泽瑞尔",
-            "卢锡安",
-            "内瑟斯"
+            "莉莉娅",
+            "妮蔻"
           ],
           "sourceFlexUnits": [
-            "烬",
-            "悠米",
-            "奎桑提",
-            "加里奥",
-            "瑟提"
+            "阿卡丽",
+            "蕾欧娜",
+            "阿狸",
+            "艾克",
+            "伊芙琳",
+            "古拉加斯"
           ],
           "sourceCarries": [
             {
-              "name": "伊泽瑞尔",
+              "name": "莉莉娅",
               "role": "carry",
               "targetStars": 3,
-              "price": 2
+              "price": 1
             },
             {
-              "name": "卢锡安",
+              "name": "妮蔻",
               "role": "subcarry",
               "targetStars": 3,
-              "price": 2
+              "price": 1
             }
           ],
           "sourceTraits": [
-            "安可",
-            "心之钢",
-            "古典乐",
+            "K/DA",
             "护卫",
-            "爵士乐",
-            "主唱"
+            "天才",
+            "主宰"
           ],
           "sourceEquipmentIdsByHero": {
-            "伊泽瑞尔": [
-              "2001",
-              "2022",
-              "2045"
+            "莉莉娅": [
+              "2006",
+              "2017",
+              "2012"
             ],
-            "卢锡安": [
-              "2004",
-              "2037",
-              "2009"
+            "妮蔻": [
+              "2020",
+              "2011",
+              "2004"
             ],
-            "内瑟斯": [
-              "2028",
+            "蕾欧娜": [
               "2034",
-              "2018"
+              "2025",
+              "2028"
             ]
           },
           "sourceEquipmentNamesByHero": {
-            "伊泽瑞尔": [
-              "无尽之刃",
-              "蓝霸符",
-              "锐利之刃"
+            "莉莉娅": [
+              "汲取剑",
+              "大天使之杖",
+              "泰坦的坚决"
             ],
-            "卢锡安": [
-              "朔极之矛",
-              "最后的轻语",
-              "红霸符"
+            "妮蔻": [
+              "莫雷洛秘典",
+              "虚空之杖",
+              "朔极之矛"
             ],
-            "内瑟斯": [
-              "石像鬼石板甲",
+            "蕾欧娜": [
               "狂徒铠甲",
-              "冕卫"
+              "振奋盔甲",
+              "石像鬼石板甲"
             ]
           },
           "sourceEquipmentPicturesById": {
-            "2001": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
             "2004": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png",
-            "2009": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2009.png",
-            "2018": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/crownguard.png",
-            "2022": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2222.png",
+            "2006": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2006.png",
+            "2011": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
+            "2012": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2052.png",
+            "2017": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2017.png",
+            "2020": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
+            "2025": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
             "2028": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
-            "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
-            "2037": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png",
-            "2045": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2045.png"
+            "2034": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png"
           },
           "sourceEquipmentPicturesByName": {
-            "无尽之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
-            "蓝霸符": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2222.png",
-            "锐利之刃": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2045.png",
+            "汲取剑": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2006.png",
+            "大天使之杖": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2017.png",
+            "泰坦的坚决": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2052.png",
+            "莫雷洛秘典": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
+            "虚空之杖": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
             "朔极之矛": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png",
-            "最后的轻语": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png",
-            "红霸符": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2009.png",
-            "石像鬼石板甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
             "狂徒铠甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
-            "冕卫": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/crownguard.png"
+            "振奋盔甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
+            "石像鬼石板甲": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png"
           },
           "sourceEquipmentNamesComplete": true,
           "sourceEquipmentNameCoverage": {
@@ -6554,82 +6554,82 @@
           },
           "sourceLineup": [
             {
-              "name": "伊泽瑞尔",
-              "heroId": "2553",
+              "name": "莉莉娅",
+              "heroId": "1556",
               "isCore": true,
               "isCarry": true,
               "isSubCarry": false,
-              "price": 2,
+              "price": 1,
               "targetStars": 3,
-              "picture": null
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lillia.png"
             },
             {
-              "name": "卢锡安",
-              "heroId": "2558",
+              "name": "妮蔻",
+              "heroId": "1557",
               "isCore": true,
               "isCarry": false,
               "isSubCarry": true,
-              "price": 2,
+              "price": 1,
               "targetStars": 3,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lucian.png"
+              "picture": null
             },
             {
-              "name": "内瑟斯",
-              "heroId": "2561",
-              "isCore": true,
-              "isCarry": false,
-              "isSubCarry": false,
-              "price": 2,
-              "targetStars": 3,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png"
-            },
-            {
-              "name": "烬",
-              "heroId": "4556",
+              "name": "阿卡丽",
+              "heroId": "5550",
               "isCore": false,
               "isCarry": false,
               "isSubCarry": false,
-              "price": 4,
+              "price": 5,
               "targetStars": null,
               "picture": null
             },
             {
-              "name": "悠米",
-              "heroId": "3567",
+              "name": "蕾欧娜",
+              "heroId": "4559",
               "isCore": false,
               "isCarry": false,
               "isSubCarry": false,
               "price": 4,
               "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yuumi.png"
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png"
             },
             {
-              "name": "奎桑提",
-              "heroId": "3558",
+              "name": "阿狸",
+              "heroId": "4550",
+              "isCore": false,
+              "isCarry": false,
+              "isSubCarry": false,
+              "price": 4,
+              "targetStars": null,
+              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ahri.png"
+            },
+            {
+              "name": "艾克",
+              "heroId": "3555",
               "isCore": false,
               "isCarry": false,
               "isSubCarry": false,
               "price": 3,
               "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png"
+              "picture": null
             },
             {
-              "name": "加里奥",
-              "heroId": "3557",
+              "name": "伊芙琳",
+              "heroId": "3556",
               "isCore": false,
               "isCarry": false,
               "isSubCarry": false,
               "price": 3,
               "targetStars": null,
-              "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png"
+              "picture": null
             },
             {
-              "name": "瑟提",
-              "heroId": "1559",
+              "name": "古拉加斯",
+              "heroId": "2554",
               "isCore": false,
               "isCarry": false,
               "isSubCarry": false,
-              "price": 1,
+              "price": 2,
               "targetStars": null,
               "picture": null
             }
